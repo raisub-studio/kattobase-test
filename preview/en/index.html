@@ -745,6 +745,55 @@ body{background:#fff}
 .hero-stage-card-title{display:block;font-size:1rem;font-weight:850;line-height:1.4}
 .hero-stage-card-dest{display:block;font-size:.78rem;font-weight:650;line-height:1.5;color:var(--muted)}
 @media(max-width:680px){.hero-stage-grid{grid-template-columns:1fr;gap:.55rem}.hero-stage-card{min-height:0;padding:.75rem 1rem}.hero-stage-heading{font-size:1rem}}
+
+/* Editor's Tip redesign: dashed border, peach background, overlapping red label.
+   Retain the site's existing font family and text sizes. */
+aside.tip{
+  border:3px dashed #ff1010;
+  border-radius:19px;
+  background:#fce9dd;
+  padding:25px 25px 10px;
+  color:var(--ink);
+  position:relative;
+}
+aside.tip::before{display:none}
+aside.tip h3{
+  position:absolute;
+  top:-21px;
+  left:16px;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  margin:0;
+  padding:8px 14px;
+  border-radius:7px;
+  background:#ff0a0a;
+  color:#fff;
+  font-size:.85rem;
+  font-weight:800;
+  line-height:1.3;
+  white-space:nowrap;
+}
+aside.tip .tip-icon{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  width:auto;
+  height:auto;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  color:inherit;
+  font-size:1.05em;
+  line-height:1;
+}
+aside.tip p{color:var(--ink);font-size:.9rem;line-height:1.75}
+@media (max-width:600px){
+  aside.tip{border-radius:15px;padding:25px 17px 10px}
+  aside.tip h3{left:12px;top:-19px;padding:7px 12px}
+}
+
 </style>
 </head>
 <body>
@@ -865,7 +914,7 @@ body{background:#fff}
   <div class="airtime-journey airtime-journey-bus"><img src="../../images/bus.svg" alt="" aria-hidden="true"><strong data-i18n="access.airportBus">BUS 50min</strong></div>
     </div>
 
-    <aside class="tip inline-tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3>
+    <aside class="tip inline-tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3>
       <p>If you're traveling to Hiroshima from another city in Japan, we recommend taking the Shinkansen!</p>
       <p>Buses from Hiroshima Airport travel to several different destinations. Check your bus's destination before boarding to make sure you take the right one.</p>
     </aside>
@@ -896,7 +945,7 @@ body{background:#fff}
   <div class="schedule-legend-bottom"><div><div class="schedule-legend-item"><span class="schedule-legend-number">4</span><div><strong data-i18n="schedule.legend4">GAME START TIME</strong></div></div></div><div><div class="schedule-legend-item"><span class="schedule-legend-number">5</span><div><strong data-i18n="schedule.legend5">EVENT</strong></div></div></div></div>
 </div>
     <aside class="tip inline-tip">
-      <h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3>
+      <h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3>
       <p>Tickets may sell out early during the following periods.</p>
       <div class="schedule-tip-chart" role="img" aria-label="1月から12月の月別スケジュール図。4月から9月の期間に灰色の帯があり、4月・5月・8月・9月・10月の一部を赤色で示しています。">
   <div class="schedule-tip-timeline" aria-hidden="true">
@@ -945,14 +994,14 @@ body{background:#fff}
 <div id="seat-dialog-content"><h4 id="seat-dialog-title">座席情報</h4></div>
 </dialog>
 </section>
-<p>空席があれば、当日券を球場窓口で購入できることもあります。座席を選ぶときは、「ビジター席」に注意してください。ビジター席は旅行者向けではなく、カープの対戦相手チームを応援する人のための席です。</p><div class="warning">GWやお盆の試合は売り切れやすいため、早めにチケットを確認しましょう。</div></div><div class="side"><div class="mini-title">SEAT IMAGE</div><div class="seat"><div class="infield">内野席</div><div class="visitor">ビジター<br>応援エリア</div><div class="field">FIELD</div><div class="carp">カープ<br>応援エリア</div><div class="home">ホーム側</div></div><p class="small">詳しい座席位置・ルールは購入前に公式座席図を確認してください。</p></div></div><aside class="tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>初めて観戦する人には、内野1階席がおすすめです。グラウンドが見やすく、落ち着いて観戦できます。応援を本格的に楽しみたい場合はカープパフォーマンス席も候補ですが、初観戦では少し上級者向けです。</p></aside></div></section>
+<p>空席があれば、当日券を球場窓口で購入できることもあります。座席を選ぶときは、「ビジター席」に注意してください。ビジター席は旅行者向けではなく、カープの対戦相手チームを応援する人のための席です。</p><div class="warning">GWやお盆の試合は売り切れやすいため、早めにチケットを確認しましょう。</div></div><div class="side"><div class="mini-title">SEAT IMAGE</div><div class="seat"><div class="infield">内野席</div><div class="visitor">ビジター<br>応援エリア</div><div class="field">FIELD</div><div class="carp">カープ<br>応援エリア</div><div class="home">ホーム側</div></div><p class="small">詳しい座席位置・ルールは購入前に公式座席図を確認してください。</p></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>初めて観戦する人には、内野1階席がおすすめです。グラウンドが見やすく、落ち着いて観戦できます。応援を本格的に楽しみたい場合はカープパフォーマンス席も候補ですが、初観戦では少し上級者向けです。</p></aside></div></section>
 <section class="guide" id="access">
   <div class="num">3</div>
   <div class="guide-body">
     <div class="title-row"><h2>Getting to the Stadium</h2></div>
     <p>Hiroshima Station, the largest train station in Hiroshima Prefecture, is about a 10-minute walk from Mazda Stadium.</p>
         <aside class="tip inline-tip">
-      <h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3>
+      <h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3>
       <p>On game days, many fans in baseball jerseys walk from Hiroshima Station to the stadium.</p>
       <p>The crowd of fans can help you find your way to the stadium.</p>
     </aside>
@@ -968,7 +1017,7 @@ body{background:#fff}
       <iframe title="Google Map of Mazda Stadium" src="https://maps.google.com/maps?q=MAZDA%20Zoom-Zoom%20%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%E5%BA%83%E5%B3%B6&amp;z=16&amp;output=embed" style="display:block;width:100%;height:clamp(260px,45vw,400px);border:0;border-radius:12px;" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </div>
         <aside class="tip inline-tip">
-      <h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3>
+      <h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3>
       <p>We recommend walking to the stadium from Hiroshima Station.</p>
       <p><strong>Tram: Matoba-cho:</strong>Trams stopping at Matoba-cho run less frequently. The walk from Matoba-cho to the stadium is also not much shorter than walking from Hiroshima Station.</p>
       <p><strong>Bus: Mazda Stadium-mae:</strong>If you're familiar with using local buses in Japan, taking the bus is another option. Otherwise, we recommend walking from Hiroshima Station.</p>
@@ -1025,8 +1074,8 @@ body{background:#fff}
         <span class="ticket-window-label ticket-window-label-gate">Gate</span>
       </div>
     </figure>
-    <aside class="tip inline-tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>There is also a ticket office near the outfield, but it is not currently in use.</p><p>Looking toward the front of the stadium, the same-day ticket counters are on the left and the advance ticket counters are on the right. If you're unsure where to go, head to the front of the stadium first, then walk left.</p></aside>
-    <div class="ticket2-guide" aria-label="How to Buy a Ticket"><h3 class="ticket2-title">How to Buy a Ticket</h3><section class="ticket2-stage" aria-label="STEP 1"><span class="ticket2-number" aria-hidden="true">1</span><div class="ticket2-body"><p>Join the single line and wait your turn.</p><p>When you reach the front, go to the next available counter.</p><p>All counters sell the same types of tickets.</p></div></section><section class="ticket2-stage" aria-label="STEP 2"><span class="ticket2-number" aria-hidden="true">2</span><div class="ticket2-body"><p>Tell the staff which seat type you want and how many tickets you need.</p><div class="ticket2-requests"><div><strong>Seat Type</strong><p>Tell the staff which type of seat you want.</p></div><div><strong>Number of Tickets</strong><p>Tell the staff how many tickets you need. If adult and child prices differ, give the number of adults and children separately.</p></div><div><strong>Seat Preference</strong><p>If you have a preference, such as an aisle seat or a seat near the front or back, tell the staff.</p></div></div><aside class="tip inline-tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>We've created a <a href="../../ticket-helper.html">ticket translation helper</a> to make buying tickets easier. Choose your seat type, number of tickets, and payment method to display a message in Japanese. Show it to the counter staff.</p><p><a class="ticket-helper-intro-link" href="../../ticket-helper.html">Open the ticket translation helper →</a></p></aside></div></section><section class="ticket2-stage" aria-label="STEP 3"><span class="ticket2-number" aria-hidden="true">3</span><div class="ticket2-body"><p>You can pay by cash, credit card, or several other payment methods.</p><div class="ticket2-payment-grid"><div class="ticket2-payment"><h4>Cash</h4><img src="../../images/現金.svg" alt="現金" loading="lazy"><p>Japanese yen</p></div><div class="ticket2-payment"><h4>Credit Card</h4><div class="ticket2-logos"><img src="../../images/cardlogo/カードVISA.svg" alt="Visa" loading="lazy"><img src="../../images/cardlogo/カードマスターカード.svg" alt="Mastercard" loading="lazy"><img src="../../images/cardlogo/カードJCB.png" alt="JCB" loading="lazy"><img src="../../images/cardlogo/カードAMEX.png" alt="American Express" loading="lazy"><img src="../../images/cardlogo/カードUnionPay.png" alt="UnionPay" loading="lazy"></div><p>Visa / Mastercard / JCB / Amex / UnionPay</p></div><div class="ticket2-payment ticket2-other"><h4>Other</h4><p>Discover / Diners Club / Transit IC cards / QUICPay / iD / WAON / nanaco / Rakuten Edy / J-Debit</p></div></div></div></section><section class="ticket2-stage" aria-label="STEP 4"><span class="ticket2-number" aria-hidden="true">4</span><div class="ticket2-body"><p>After paying, collect your ticket.</p></div></section></div>
+    <aside class="tip inline-tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>There is also a ticket office near the outfield, but it is not currently in use.</p><p>Looking toward the front of the stadium, the same-day ticket counters are on the left and the advance ticket counters are on the right. If you're unsure where to go, head to the front of the stadium first, then walk left.</p></aside>
+    <div class="ticket2-guide" aria-label="How to Buy a Ticket"><h3 class="ticket2-title">How to Buy a Ticket</h3><section class="ticket2-stage" aria-label="STEP 1"><span class="ticket2-number" aria-hidden="true">1</span><div class="ticket2-body"><p>Join the single line and wait your turn.</p><p>When you reach the front, go to the next available counter.</p><p>All counters sell the same types of tickets.</p></div></section><section class="ticket2-stage" aria-label="STEP 2"><span class="ticket2-number" aria-hidden="true">2</span><div class="ticket2-body"><p>Tell the staff which seat type you want and how many tickets you need.</p><div class="ticket2-requests"><div><strong>Seat Type</strong><p>Tell the staff which type of seat you want.</p></div><div><strong>Number of Tickets</strong><p>Tell the staff how many tickets you need. If adult and child prices differ, give the number of adults and children separately.</p></div><div><strong>Seat Preference</strong><p>If you have a preference, such as an aisle seat or a seat near the front or back, tell the staff.</p></div></div><aside class="tip inline-tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>We've created a <a href="../../ticket-helper.html">ticket translation helper</a> to make buying tickets easier. Choose your seat type, number of tickets, and payment method to display a message in Japanese. Show it to the counter staff.</p><p><a class="ticket-helper-intro-link" href="../../ticket-helper.html">Open the ticket translation helper →</a></p></aside></div></section><section class="ticket2-stage" aria-label="STEP 3"><span class="ticket2-number" aria-hidden="true">3</span><div class="ticket2-body"><p>You can pay by cash, credit card, or several other payment methods.</p><div class="ticket2-payment-grid"><div class="ticket2-payment"><h4>Cash</h4><img src="../../images/現金.svg" alt="現金" loading="lazy"><p>Japanese yen</p></div><div class="ticket2-payment"><h4>Credit Card</h4><div class="ticket2-logos"><img src="../../images/cardlogo/カードVISA.svg" alt="Visa" loading="lazy"><img src="../../images/cardlogo/カードマスターカード.svg" alt="Mastercard" loading="lazy"><img src="../../images/cardlogo/カードJCB.png" alt="JCB" loading="lazy"><img src="../../images/cardlogo/カードAMEX.png" alt="American Express" loading="lazy"><img src="../../images/cardlogo/カードUnionPay.png" alt="UnionPay" loading="lazy"></div><p>Visa / Mastercard / JCB / Amex / UnionPay</p></div><div class="ticket2-payment ticket2-other"><h4>Other</h4><p>Discover / Diners Club / Transit IC cards / QUICPay / iD / WAON / nanaco / Rakuten Edy / J-Debit</p></div></div></div></section><section class="ticket2-stage" aria-label="STEP 4"><span class="ticket2-number" aria-hidden="true">4</span><div class="ticket2-body"><p>After paying, collect your ticket.</p></div></section></div>
 <p class="section-draft-note">Same-day tickets are not always available. Check the <a href="https://www.carp.co.jp/ticket/" target="_blank" rel="noopener noreferrer">official Carp ticket information</a> for availability and purchase conditions.</p>
   </div>
 </section>
@@ -1047,7 +1096,7 @@ body{background:#fff}
       <div class="takeit-item"><span class="takeit-mark" aria-hidden="true"><img src="../../images/マーク_チェック.svg" alt=""></span><img src="../../images/item/パック.svg" alt="" loading="lazy"><span class="takeit-name">Carton Drink</span></div>
     </div>
   </div>
-</div><aside class="tip inline-tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>Some visitors accidentally bring bottled sake to the stadium after buying it as a souvenir. Please leave bottled alcohol at your hotel or in a coin locker.</p></aside><p>The Visitor Performance Section is for fans supporting the team playing against the Carp. The Carp Performance Section is for Carp fans.</p><p>Do not wear the opposing team's uniform or use its cheering merchandise in either performance section.</p><div class="cheering-zones-chart" role="group" aria-label="Cheering section rules. Opposing team merchandise and cheering are prohibited in the Carp Performance Section; Carp merchandise and cheering are prohibited in the Visitor Performance Section. Check the rules for other seating areas as well.">
+</div><aside class="tip inline-tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>Some visitors accidentally bring bottled sake to the stadium after buying it as a souvenir. Please leave bottled alcohol at your hotel or in a coin locker.</p></aside><p>The Visitor Performance Section is for fans supporting the team playing against the Carp. The Carp Performance Section is for Carp fans.</p><p>Do not wear the opposing team's uniform or use its cheering merchandise in either performance section.</p><div class="cheering-zones-chart" role="group" aria-label="Cheering section rules. Opposing team merchandise and cheering are prohibited in the Carp Performance Section; Carp merchandise and cheering are prohibited in the Visitor Performance Section. Check the rules for other seating areas as well.">
   <div class="cheering-zone cheering-zone-ng">
     <h3 class="cheering-zone-status">NG</h3>
     <h4 class="cheering-zone-heading">Carp Performance Section</h4>
@@ -1091,7 +1140,7 @@ body{background:#fff}
     </div>
     <p>Please check the rules for cheering and merchandise in other seating areas too.</p>
   </div>
-</div><aside class="tip inline-tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>Even if your cap or jersey belongs to an unrelated team, be careful if its colors or design resemble those of the opposing team.</p><p>Staff may approach you, or it could lead to misunderstandings or trouble with other spectators.</p><p>We recommend avoiding items that could be mistaken for the opposing team's gear in the performance sections.</p></aside></div><aside class="tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>On rainy days, we recommend wearing a raincoat instead of using an umbrella at your seat.</p></aside></div></div></section>
+</div><aside class="tip inline-tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>Even if your cap or jersey belongs to an unrelated team, be careful if its colors or design resemble those of the opposing team.</p><p>Staff may approach you, or it could lead to misunderstandings or trouble with other spectators.</p><p>We recommend avoiding items that could be mistaken for the opposing team's gear in the performance sections.</p></aside></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>On rainy days, we recommend wearing a raincoat instead of using an umbrella at your seat.</p></aside></div></div></section>
 <section class="guide" id="gate"><div class="num">6</div><div><div class="title-row"><h2>入場口</h2><span class="kicker">ENTER THE BALLPARK</span></div>
 <p>入場開始は試合開始の３時間前です。</p>
 <p>開場時間と、座席に着席できる時間にはズレがあります。</p>
@@ -1200,9 +1249,9 @@ body{background:#fff}
     <p class="section-draft-note" style="color:#c8102e;font-weight:800;">2027年のチケット情報が発表され次第更新します</p>
   </div>
 </section>
-<section class="guide" id="goods"><div class="num">8</div><div><div class="title-row"><h2>グッズ</h2><span class="kicker">WEAR THE RED</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>カープグッズは、マツダ スタジアム内のショップや、広島駅周辺の販売店で購入できます。ユニフォーム、タオル、メガホン、風船など、観戦を楽しむためのグッズがそろっています。</p><p>試合前や試合終了後はショップが混みやすいため、ゆっくり選びたい場合は試合中に立ち寄るのがおすすめです。</p><p>ビジターパフォーマンス席ではカープグッズを使えず、カープパフォーマンス席では対戦相手チームのグッズを使えません。</p></div><div class="side"><div class="mini-title">EASY STARTERS</div><div class="goods"><div class="good"><span>📣</span>メガホン</div><div class="good"><span>🧣</span>タオル</div><div class="good"><span>👕</span>ユニフォーム</div><div class="good"><span>🎈</span>風船</div></div><p class="small">ユニフォームは日本サイズなので、試着またはサイズ表の確認がおすすめです。</p></div></div><aside class="tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>初めて観戦する人には、応援にすぐ参加しやすいメガホンがおすすめです。荷物を増やしたくない場合は、タオルが便利です。ユニフォームやタオルを身につけると、写真でもカープ観戦らしい雰囲気を楽しめます。</p></aside></div></section>
-<section class="guide" id="inside"><div class="num">9</div><div><div class="title-row"><h2>球場内のようす</h2><span class="kicker">MORE THAN BASEBALL</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>球場内には、飲食店、売店、グッズショップ、トイレ、授乳室、喫煙所などがあります。購入した食べ物や飲み物は、座席で楽しめます。</p><p>座席の後ろにあるコンコースは一周でき、場所によってはグラウンドを見ながら歩くこともできます。早めに入場して、球場内を散策するのも観戦の楽しみのひとつです。</p><div class="tags"><span class="tag">コンコースを一周</span><span class="tag red">座席で飲食OK</span><span class="tag">多目的トイレあり</span></div></div><aside class="tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>売店は試合前に混みやすいため、ゆっくり選びたい場合は試合中がおすすめです。ただし、カープうどんなど人気メニューは売り切れることがあるため、食べたいものが決まっている場合は早めに買いましょう。</p></aside></div></div></section>
-<section class="guide" id="event"><div class="num">10</div><div><div class="title-row"><h2>試合中のイベント</h2><span class="kicker">JOIN THE ENERGY</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>試合前にはスターティングメンバー発表や始球式があり、試合中にはイニング間イベントや大型ビジョンでの映像演出が行われます。</p><p>カープの応援は主に攻撃中に行われます。応援歌を知らなくても、周囲に合わせて拍手や手拍子をするだけで楽しめます。</p><p>7回表終了後、カープの7回裏の攻撃前にはジェット風船を飛ばします。風船を使う場合は、球場で販売されている専用のものを購入してください。</p></div><div class="side"><div class="mini-title">GAME DAY FLOW</div><div class="timeline"><div class="event"><b>試合前</b><span>選手紹介・始球式</span></div><div class="event"><b>攻撃中</b><span>応援歌・コール・拍手</span></div><div class="event"><b>7回</b><span>ジェット風船</span></div><div class="event"><b>試合後</b><span>ヒーローインタビュー</span></div></div></div></div><aside class="tip"><h3><span class="tip-icon"><img src="../../images/icon_megaphone.svg" alt="" aria-hidden="true" width="22" height="22"></span>Editor's Tip</h3><p>初めての人は、拍手やメガホンを使った応援から参加するのがおすすめです。カープらしい雰囲気を味わいたいなら、選手名に合わせて立ったり座ったりする「スクワット応援」と、7回のジェット風船に注目してください。</p></aside></div></section>
+<section class="guide" id="goods"><div class="num">8</div><div><div class="title-row"><h2>グッズ</h2><span class="kicker">WEAR THE RED</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>カープグッズは、マツダ スタジアム内のショップや、広島駅周辺の販売店で購入できます。ユニフォーム、タオル、メガホン、風船など、観戦を楽しむためのグッズがそろっています。</p><p>試合前や試合終了後はショップが混みやすいため、ゆっくり選びたい場合は試合中に立ち寄るのがおすすめです。</p><p>ビジターパフォーマンス席ではカープグッズを使えず、カープパフォーマンス席では対戦相手チームのグッズを使えません。</p></div><div class="side"><div class="mini-title">EASY STARTERS</div><div class="goods"><div class="good"><span>📣</span>メガホン</div><div class="good"><span>🧣</span>タオル</div><div class="good"><span>👕</span>ユニフォーム</div><div class="good"><span>🎈</span>風船</div></div><p class="small">ユニフォームは日本サイズなので、試着またはサイズ表の確認がおすすめです。</p></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>初めて観戦する人には、応援にすぐ参加しやすいメガホンがおすすめです。荷物を増やしたくない場合は、タオルが便利です。ユニフォームやタオルを身につけると、写真でもカープ観戦らしい雰囲気を楽しめます。</p></aside></div></section>
+<section class="guide" id="inside"><div class="num">9</div><div><div class="title-row"><h2>球場内のようす</h2><span class="kicker">MORE THAN BASEBALL</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>球場内には、飲食店、売店、グッズショップ、トイレ、授乳室、喫煙所などがあります。購入した食べ物や飲み物は、座席で楽しめます。</p><p>座席の後ろにあるコンコースは一周でき、場所によってはグラウンドを見ながら歩くこともできます。早めに入場して、球場内を散策するのも観戦の楽しみのひとつです。</p><div class="tags"><span class="tag">コンコースを一周</span><span class="tag red">座席で飲食OK</span><span class="tag">多目的トイレあり</span></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>売店は試合前に混みやすいため、ゆっくり選びたい場合は試合中がおすすめです。ただし、カープうどんなど人気メニューは売り切れることがあるため、食べたいものが決まっている場合は早めに買いましょう。</p></aside></div></div></section>
+<section class="guide" id="event"><div class="num">10</div><div><div class="title-row"><h2>試合中のイベント</h2><span class="kicker">JOIN THE ENERGY</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>試合前にはスターティングメンバー発表や始球式があり、試合中にはイニング間イベントや大型ビジョンでの映像演出が行われます。</p><p>カープの応援は主に攻撃中に行われます。応援歌を知らなくても、周囲に合わせて拍手や手拍子をするだけで楽しめます。</p><p>7回表終了後、カープの7回裏の攻撃前にはジェット風船を飛ばします。風船を使う場合は、球場で販売されている専用のものを購入してください。</p></div><div class="side"><div class="mini-title">GAME DAY FLOW</div><div class="timeline"><div class="event"><b>試合前</b><span>選手紹介・始球式</span></div><div class="event"><b>攻撃中</b><span>応援歌・コール・拍手</span></div><div class="event"><b>7回</b><span>ジェット風船</span></div><div class="event"><b>試合後</b><span>ヒーローインタビュー</span></div></div></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>初めての人は、拍手やメガホンを使った応援から参加するのがおすすめです。カープらしい雰囲気を味わいたいなら、選手名に合わせて立ったり座ったりする「スクワット応援」と、7回のジェット風船に注目してください。</p></aside></div></section>
 </main>
 <footer class="footer"><div class="footer-in"><h2>KATTOBASE</h2><p>広島で野球を観る旅行者のための、個人制作・非公式ガイドです。チケット、運用、イベント、ルール、店舗情報などは変更される場合があります。観戦当日は必ず公式サイトの最新情報をご確認ください。</p><div class="sources"><a href="https://www.carp.co.jp/" target="_blank" rel="noopener">広島東洋カープ公式</a><a href="https://www.ticket.carp.co.jp/calendar/" target="_blank" rel="noopener">公式日程</a><a href="https://www.carp.co.jp/ticket/" target="_blank" rel="noopener">公式チケット</a><a href="https://www.carp.co.jp/stadium/guide" target="_blank" rel="noopener">観戦ガイド</a><a href="https://www.carp.co.jp/stadium/rules" target="_blank" rel="noopener">観戦ルール</a></div><p class="smallfoot">© KATTOBASE. This is an unofficial personal guide and is not affiliated with Hiroshima Toyo Carp or MAZDA Zoom-Zoom Stadium Hiroshima.</p></div></footer><button class="top" type="button" aria-label="ページ上部へ戻る">↑</button><script>const b=document.querySelector('.top');const t=()=>b.classList.toggle('show',scrollY>650);addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));</script>
 <script>
