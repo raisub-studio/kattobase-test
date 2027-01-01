@@ -800,6 +800,15 @@ aside.tip p{color:var(--ink);font-size:.9rem;line-height:1.75}
 .stadium-overview-map img{display:block;width:100%;height:auto}
 .stadium-overview-map figcaption{font-size:.83rem;color:var(--muted);margin-top:.55rem;line-height:1.6}
 
+
+/* STEP8 stadium-floor selector */
+.stadium-floor-tabs{display:inline-flex;gap:4px;padding:4px;border-radius:10px;background:#edf0f3;margin:1rem 0 .5rem}
+.stadium-floor-tabs button{font:inherit;font-size:.9rem;font-weight:700;color:var(--navy);background:transparent;border:0;border-radius:7px;padding:.45rem 1.4rem;cursor:pointer}
+.stadium-floor-tabs button[aria-pressed="true"]{background:var(--navy);color:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.stadium-floor-tabs button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.stadium-floor-tabs button:disabled{opacity:.5;cursor:wait}
+.stadium-overview-map .stadium-map-content svg{display:block;width:100%;height:auto}
+
 </style>
 </head>
 <body>
@@ -1255,7 +1264,7 @@ aside.tip p{color:var(--ink);font-size:.9rem;line-height:1.75}
     <p class="section-draft-note" style="color:#c8102e;font-weight:800;">2027年のチケット情報が発表され次第更新します</p>
   </div>
 </section>
-<section class="guide" id="inside"><div class="num">8</div><div><div class="title-row"><h2>球場内案内</h2><span class="kicker">MORE THAN BASEBALL</span></div><figure class="stadium-overview-map"><img src="../../images/地図球場内10_Plain.svg" alt="マツダスタジアムの球場内マップ。座席、通路、グラウンドなどの位置関係を示した図。" loading="lazy" decoding="async"><figcaption>球場内マップ（施設や売店の位置は今後追加予定）</figcaption></figure><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>球場内には、飲食店、売店、グッズショップ、トイレ、授乳室、喫煙所などがあります。購入した食べ物や飲み物は、座席で楽しめます。</p><p>座席の後ろにあるコンコースは一周でき、場所によってはグラウンドを見ながら歩くこともできます。早めに入場して、球場内を散策するのも観戦の楽しみのひとつです。</p><div class="tags"><span class="tag">コンコースを一周</span><span class="tag red">座席で飲食OK</span><span class="tag">多目的トイレあり</span></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>売店は試合前に混みやすいため、ゆっくり選びたい場合は試合中がおすすめです。ただし、カープうどんなど人気メニューは売り切れることがあるため、食べたいものが決まっている場合は早めに買いましょう。</p></aside></div></div></section>
+<section class="guide" id="inside"><div class="num">8</div><div><div class="title-row"><h2>球場内案内</h2><span class="kicker">MORE THAN BASEBALL</span></div><figure class="stadium-overview-map"><div class="stadium-floor-tabs" role="group" aria-label="選擇樓層"><button type="button" data-floor="1" aria-pressed="true" disabled>1樓</button><button type="button" data-floor="2" aria-pressed="false" disabled>2樓</button></div><div class="stadium-map-content"><img src="../../images/地図球場内10_Plain.svg" alt="マツダスタジアムの球場内マップ。座席、通路、グラウンドなどの位置関係を示した図。" loading="lazy" decoding="async"></div><figcaption>球場内マップ（施設や売店の位置は今後追加予定）</figcaption></figure><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>球場内には、飲食店、売店、グッズショップ、トイレ、授乳室、喫煙所などがあります。購入した食べ物や飲み物は、座席で楽しめます。</p><p>座席の後ろにあるコンコースは一周でき、場所によってはグラウンドを見ながら歩くこともできます。早めに入場して、球場内を散策するのも観戦の楽しみのひとつです。</p><div class="tags"><span class="tag">コンコースを一周</span><span class="tag red">座席で飲食OK</span><span class="tag">多目的トイレあり</span></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>売店は試合前に混みやすいため、ゆっくり選びたい場合は試合中がおすすめです。ただし、カープうどんなど人気メニューは売り切れることがあるため、食べたいものが決まっている場合は早めに買いましょう。</p></aside></div></div></section>
 <section class="guide" id="goods"><div class="num">9</div><div><div class="title-row"><h2>グッズ</h2><span class="kicker">WEAR THE RED</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>カープグッズは、マツダ スタジアム内のショップや、広島駅周辺の販売店で購入できます。ユニフォーム、タオル、メガホン、風船など、観戦を楽しむためのグッズがそろっています。</p><p>試合前や試合終了後はショップが混みやすいため、ゆっくり選びたい場合は試合中に立ち寄るのがおすすめです。</p><p>ビジターパフォーマンス席ではカープグッズを使えず、カープパフォーマンス席では対戦相手チームのグッズを使えません。</p></div><div class="side"><div class="mini-title">EASY STARTERS</div><div class="goods"><div class="good"><span>📣</span>メガホン</div><div class="good"><span>🧣</span>タオル</div><div class="good"><span>👕</span>ユニフォーム</div><div class="good"><span>🎈</span>風船</div></div><p class="small">ユニフォームは日本サイズなので、試着またはサイズ表の確認がおすすめです。</p></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>初めて観戦する人には、応援にすぐ参加しやすいメガホンがおすすめです。荷物を増やしたくない場合は、タオルが便利です。ユニフォームやタオルを身につけると、写真でもカープ観戦らしい雰囲気を楽しめます。</p></aside></div></section>
 <section class="guide" id="event"><div class="num">10</div><div><div class="title-row"><h2>試合中のイベント</h2><span class="kicker">JOIN THE ENERGY</span></div><div class="cols"><div class="fact"><div class="label">BASIC INFO</div><p>試合前にはスターティングメンバー発表や始球式があり、試合中にはイニング間イベントや大型ビジョンでの映像演出が行われます。</p><p>カープの応援は主に攻撃中に行われます。応援歌を知らなくても、周囲に合わせて拍手や手拍子をするだけで楽しめます。</p><p>7回表終了後、カープの7回裏の攻撃前にはジェット風船を飛ばします。風船を使う場合は、球場で販売されている専用のものを購入してください。</p></div><div class="side"><div class="mini-title">GAME DAY FLOW</div><div class="timeline"><div class="event"><b>試合前</b><span>選手紹介・始球式</span></div><div class="event"><b>攻撃中</b><span>応援歌・コール・拍手</span></div><div class="event"><b>7回</b><span>ジェット風船</span></div><div class="event"><b>試合後</b><span>ヒーローインタビュー</span></div></div></div></div><aside class="tip"><h3><span class="tip-icon" aria-hidden="true">💡</span>Editor's Tip</h3><p>初めての人は、拍手やメガホンを使った応援から参加するのがおすすめです。カープらしい雰囲気を味わいたいなら、選手名に合わせて立ったり座ったりする「スクワット応援」と、7回のジェット風船に注目してください。</p></aside></div></section>
 </main>
@@ -1439,4 +1448,43 @@ fetch('../../images/%E5%BA%A7%E5%B8%AD%E5%9B%B308_web.svg').then(r=>{if(!r.ok)th
   }
 })();
 </script>
+
+<script>
+/* STEP8: load the SVG inline so its Inkscape layer IDs can be toggled. */
+(()=>{
+ const figure=document.querySelector('#inside .stadium-overview-map');
+ if(!figure)return;
+ const holder=figure.querySelector('.stadium-map-content');
+ const image=holder&&holder.querySelector('img');
+ const buttons=[...figure.querySelectorAll('.stadium-floor-tabs button')];
+ if(!image||buttons.length!==2)return;
+ const source=image.getAttribute('src');
+ let mapSvg=null, selected='1';
+ const setFloor=(floor)=>{
+  selected=floor;
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.floor===floor)));
+  if(!mapSvg)return;
+  const second=mapSvg.querySelector('#floor-2');
+  const firstFacilities=mapSvg.querySelector('#facilities-1f');
+  if(second)second.style.setProperty('display',floor==='1'?'none':'inline','important');
+  if(firstFacilities)firstFacilities.style.setProperty('display',floor==='2'?'none':'inline','important');
+ };
+ buttons.forEach(button=>button.addEventListener('click',()=>setFloor(button.dataset.floor)));
+ fetch(source).then(response=>{if(!response.ok)throw Error('SVG not found');return response.text()})
+  .then(text=>{
+    const doc=new DOMParser().parseFromString(text,'image/svg+xml');
+    const svg=doc.documentElement;
+    if(svg.localName!=='svg'||!svg.querySelector('#floor-2')||!svg.querySelector('#facilities-1f'))throw Error('SVG layers not found');
+    mapSvg=document.importNode(svg,true);
+    mapSvg.removeAttribute('width');
+    mapSvg.removeAttribute('height');
+    mapSvg.setAttribute('role','img');
+    mapSvg.setAttribute('aria-label',image.alt);
+    setFloor(selected);
+    holder.replaceChildren(mapSvg);
+    buttons.forEach(button=>{button.disabled=false});
+  }).catch(error=>{console.warn('Stadium map floor switch unavailable:',error);});
+})();
+</script>
+
 </body></html>
